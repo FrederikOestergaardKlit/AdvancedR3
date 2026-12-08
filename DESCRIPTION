@@ -8,3 +8,6 @@ BugReports: https://github.com/FrederikOestergaardKlit/AdvancedR3/issues
 Imports: 
     fs,
     here
+Suggests: 
+    styler,
+    usethis
