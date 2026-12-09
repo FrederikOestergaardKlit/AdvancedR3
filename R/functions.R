@@ -1,5 +1,3 @@
-
-
 #' create_table_descriptive_stats summarises numeric variables by mean and sd
 #'
 #' @param data takes a data set
@@ -10,4 +8,18 @@ create_table_descriptive_stats <- function(data) {
     dplyr::select(dplyr::where(is.numeric)) |>
     tidyr::pivot_longer(everything()) |>
     dplyr::summarise(dplyr::across(value, list(mean = mean, sd = sd)), .by = name)
+}
+
+#' create_plot_counts creates a bar plot
+#'
+#' @param data
+#'
+#' @returns A plot object
+create_plot_counts <- function(data) {
+  data |>
+    dplyr::select(dplyr::where(is.logical)) |>
+    tidyr::pivot_longer(dplyr::everything()) |>
+    ggplot2::ggplot(ggplot2::aes(value)) +
+    ggplot2::geom_bar() +
+    ggplot2::facet_wrap(ggplot2::vars(name))
 }

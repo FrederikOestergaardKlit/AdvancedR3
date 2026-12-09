@@ -27,10 +27,5 @@ create_table_descriptive_stats(targets::tar_read(cv_risk))
 ## Plot of counts
 
 ```{r}
-cv_risk |>
-  select(where(is.logical)) |>
-  pivot_longer(everything()) |>
-  ggplot(aes(value)) +
-  geom_bar() +
-  facet_wrap(vars(name))
+create_plot_counts(targets::tar_read(cv_risk))
 ```
