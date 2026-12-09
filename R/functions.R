@@ -19,7 +19,15 @@ create_plot_counts <- function(data) {
   data |>
     dplyr::select(dplyr::where(is.logical)) |>
     tidyr::pivot_longer(dplyr::everything()) |>
-    ggplot2::ggplot(ggplot2::aes(value)) +
+    dplyr::mutate(name = snakecase::to_sentence_case(name)) |>
+    ggplot2::ggplot(ggplot2::aes(value, fill = value)) +
     ggplot2::geom_bar() +
-    ggplot2::facet_wrap(ggplot2::vars(name))
+    ggplot2::facet_wrap(ggplot2::vars(name)) +
+    ggplot2::labs(
+      x = NULL,
+      y = "Number of individuals"
+    ) +
+    ggplot2::theme_classic() +
+    ggplot2::theme(legend.position = "none") +
+    ggplot2::scale_fill_viridis_d()
 }
