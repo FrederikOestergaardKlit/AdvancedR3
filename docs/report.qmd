@@ -39,6 +39,5 @@ tar_read(plot_counts)
 ## Results:
 
 ```{r}
-targets::tar_read(cv_risk) |>
-  fit_all_models()
+tar_read(model_results)
 ```
