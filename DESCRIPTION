@@ -9,9 +9,11 @@ Imports:
     dplyr,
     fs,
     here,
+    knitr,
     tarchetypes,
     targets,
-    tidyr
+    tidyr,
+    tidyselect
 Suggests: 
     styler,
     usethis
