@@ -15,7 +15,6 @@ editor_options:
 library(tidyverse)
 library(targets)
 tar_config_set(store = here::here("_targets"))
-source(here::here("R/functions.R"))
 cv_risk <- tar_read(cv_risk)
 ```
 
@@ -23,4 +22,15 @@ cv_risk <- tar_read(cv_risk)
 
 ```{r}
 create_table_descriptive_stats(targets::tar_read(cv_risk))
+```
+
+## Plot of counts
+
+```{r}
+cv_risk |>
+  select(where(is.logical)) |>
+  pivot_longer(everything()) |>
+  ggplot(aes(value)) +
+  geom_bar() +
+  facet_wrap(vars(name))
 ```
