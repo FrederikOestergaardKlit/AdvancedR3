@@ -31,3 +31,30 @@ create_plot_counts <- function(data) {
     ggplot2::theme(legend.position = "none") +
     ggplot2::scale_fill_viridis_d()
 }
+
+
+#' fit_model fits a logistic regression based on a specified model formula
+#'
+#' @param data data in use
+#' @param model model formula
+#'
+#' @returns A tibble
+fit_model <- function(data, model) {
+  subsetted_data <- data |>
+    dplyr::select(all.vars(model))
+
+  transformed_data <- subsetted_data |>
+    dplyr::mutate(dplyr::across(dplyr::where(is.numeric), \(x) as.vector(scale(x))))
+
+  fitted_model <- stats::glm(
+    formula = model,
+    data = transformed_data,
+    family = stats::binomial(link = logit)
+  )
+
+  fitted_model |>
+    broom::tidy(exponentiate = TRUE) |>
+    dplyr::mutate(
+      model = deparse(model, width.cutoff = 200), .before = dplyr::everything()
+    )
+}

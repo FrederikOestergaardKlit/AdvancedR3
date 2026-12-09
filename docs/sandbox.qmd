@@ -37,23 +37,8 @@ model <- outcome_death ~ score2_10y
 # str(model)
 # all.vars(model)
 
-data <- cv_risk
 
-subsetted_data <- data |>
-  select(all.vars(model))
+targets::tar_read(cv_risk) |>
+  fit_model(outcome_death ~ score2_10y)
 
-transformed_data <- subsetted_data |>
-  mutate(across(where(is.numeric), \(x) as.vector(scale(x))))
-
-fitted_model <- glm(
-  formula = model,
-  data = transformed_data,
-  family = binomial(link = logit)
-)
-
-fitted_model |>
-  broom::tidy(exponentiate = TRUE) |>
-  mutate(
-    model = deparse(model, width.cutoff = 2000), .before = everything()
-  )
 ```

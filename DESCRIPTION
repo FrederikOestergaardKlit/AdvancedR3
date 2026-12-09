@@ -13,6 +13,7 @@ Imports:
     here,
     knitr,
     snakecase,
+    stats,
     tarchetypes,
     targets,
     tidyr,
