@@ -67,9 +67,22 @@ fit_model <- function(data, model) {
 #' @returns A tibble
 fit_all_models <- function(data) {
   list(
+    # Base models death
     outcome_death ~ score2_10y,
-    outcome_death ~ ascvd_pce_10y
+    outcome_death ~ ascvd_pce_10y,
+
+    # Adjusted models death
+    outcome_death ~ score2_10y + age + gender + smoking + alcohol_use,
+    outcome_death ~ ascvd_pce_10y + age + gender + smoking + alcohol_use,
+
+    # Base models cv_event
+    outcome_any_cv_event ~ score2_10y,
+    outcome_any_cv_event ~ ascvd_pce_10y,
+
+    # Adjusted models cv_event
+    outcome_any_cv_event ~ score2_10y + age + gender + smoking + alcohol_use,
+    outcome_any_cv_event ~ ascvd_pce_10y + age + gender + smoking + alcohol_use
   ) |>
-    purrr::map(\(model) fit_model(cv_risk, model)) |>
+    purrr::map(\(model) fit_model(data, model)) |>
     purrr::list_rbind()
 }
