@@ -2,6 +2,8 @@
 title: "Draft Quarto document"
 author: "Your Name"
 format: html
+editor_options: 
+  chunk_output_type: console
 ---
 
 ## Header 1
