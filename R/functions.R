@@ -58,3 +58,18 @@ fit_model <- function(data, model) {
       model = deparse(model, width.cutoff = 200), .before = dplyr::everything()
     )
 }
+
+
+#' fit_all_models maps fit_model to all models
+#'
+#' @param data data in use
+#'
+#' @returns A tibble
+fit_all_models <- function(data) {
+  list(
+    outcome_death ~ score2_10y,
+    outcome_death ~ ascvd_pce_10y
+  ) |>
+    purrr::map(\(model) fit_model(cv_risk, model)) |>
+    purrr::list_rbind()
+}

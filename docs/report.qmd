@@ -40,5 +40,5 @@ tar_read(plot_counts)
 
 ```{r}
 targets::tar_read(cv_risk) |>
-  fit_model(outcome_death ~ score2_10y)
+  fit_all_models()
 ```

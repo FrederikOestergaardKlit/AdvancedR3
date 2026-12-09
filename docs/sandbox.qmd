@@ -37,8 +37,15 @@ model <- outcome_death ~ score2_10y
 # str(model)
 # all.vars(model)
 
-
 targets::tar_read(cv_risk) |>
   fit_model(outcome_death ~ score2_10y)
+
+```
+
+```{r}
+
+
+
+
 
 ```
