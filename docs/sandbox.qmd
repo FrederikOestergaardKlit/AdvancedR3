@@ -47,3 +47,9 @@ targets::tar_read(cv_risk) |>
 ```{r}
 tar_read(model_results) 
 ```
+
+## Result: Model plot
+
+```{r}
+create_plot_model_results(targets::tar_read(model_results))
+```

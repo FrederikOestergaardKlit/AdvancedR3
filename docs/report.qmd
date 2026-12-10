@@ -53,8 +53,8 @@ tar_read(model_results) |>
   knitr::kable()
 ```
 
-## Figure of model results
+## Result: Model plot
 
 ```{r}
-create_plot_model_results(targets::tar_read(model_results))
+tar_read(plot_model_results)
 ```
