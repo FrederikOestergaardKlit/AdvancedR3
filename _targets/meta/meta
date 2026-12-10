@@ -7,5 +7,5 @@ create_plot_counts|function|d8f964165821ea8a
 fit_model|function|9a3b6e005dd64202
 create_table_descriptive_stats|function|711deda0ad5aecb1
 fit_all_models|function|673e9a0bdafbebca
-model_results|stem|071ed8dfa41db341|853756ae3c7528ef|94964318cb3b3b12|-1523611067||t20797.3588553989s|s1540b|1540|rds|local|vector|||0.51||
-report|stem|0ee41800166ad302|a304e7b50b9027df|fba5cdffab04d191|787668912|docs/report.html*docs/report.qmd|t20797.3590388156s|s40719b|40719|file|local|vector|||14.93||
+model_results|stem|071ed8dfa41db341|853756ae3c7528ef|94964318cb3b3b12|-1523611067||t20797.4244565883s|s1540b|1540|rds|local|vector|||0.16||
+report|stem|e3d35d3678ab0bc4|a304e7b50b9027df|fba5cdffab04d191|787668912|docs/report.html*docs/report.qmd|t20797.4245514933s|s32502b|32502|file|local|vector|||7.81||
