@@ -15,6 +15,7 @@ Imports:
     purrr,
     snakecase,
     stats,
+    stringr,
     tarchetypes,
     targets,
     tidyr,

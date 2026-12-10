@@ -42,10 +42,8 @@ targets::tar_read(cv_risk) |>
 
 ```
 
+## Extracting info from the formula
+
 ```{r}
-
-
-
-
-
+tar_read(model_results) 
 ```

@@ -6,6 +6,6 @@ plot_counts|stem|c9bbfc72065e497e|e55826817b5e1902|f4a675c73b21db26|1921648811||
 create_plot_counts|function|d8f964165821ea8a
 fit_model|function|9a3b6e005dd64202
 create_table_descriptive_stats|function|711deda0ad5aecb1
-fit_all_models|function|07002a3148d70c2f
-model_results|stem|4c71f66b333a8b2a|853756ae3c7528ef|1bf4553a369cdf78|-1523611067||t20796.5975477045s|s1479b|1479|rds|local|vector|||0.16||
-report|stem|734d4017f887808d|a304e7b50b9027df|054956d25313bd74|787668912|docs/report.html*docs/report.qmd|t20796.5976443651s|s25932b|25932|file|local|vector|||7.97||
+fit_all_models|function|673e9a0bdafbebca
+model_results|stem|071ed8dfa41db341|853756ae3c7528ef|94964318cb3b3b12|-1523611067||t20797.3588553989s|s1540b|1540|rds|local|vector|||0.51||
+report|stem|0ee41800166ad302|a304e7b50b9027df|fba5cdffab04d191|787668912|docs/report.html*docs/report.qmd|t20797.3590388156s|s40719b|40719|file|local|vector|||14.93||
