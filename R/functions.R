@@ -113,5 +113,11 @@ create_plot_model_results <- function(results) {
     )) +
     ggplot2::geom_pointrange(position = ggplot2::position_dodge(width = 0.2)) +
     ggplot2::geom_vline(xintercept = 1, linetype = "dashed") +
-    ggplot2::facet_grid(cols = ggplot2::vars(outcome))
+    ggplot2::labs(
+      x = "OR (SE)",
+      y = "Predictor"
+    ) +
+    ggplot2::facet_grid(cols = ggplot2::vars(outcome)) +
+    ggplot2::theme_minimal() +
+    ggplot2::scale_colour_viridis_d()
 }

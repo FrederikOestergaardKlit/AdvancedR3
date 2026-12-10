@@ -6,8 +6,8 @@ plot_counts|stem|c9bbfc72065e497e|e55826817b5e1902|f4a675c73b21db26|1921648811||
 model_results|stem|071ed8dfa41db341|853756ae3c7528ef|94964318cb3b3b12|-1523611067||t20797.4244565883s|s1540b|1540|rds|local|vector|||0.16||
 create_plot_counts|function|d8f964165821ea8a
 fit_model|function|9a3b6e005dd64202
-create_plot_model_results|function|9fad7c064d128654
+create_plot_model_results|function|7d86147fb2bf4278
 create_table_descriptive_stats|function|711deda0ad5aecb1
 fit_all_models|function|673e9a0bdafbebca
-plot_model_results|stem|adfda0b10e50a4fa|96cd43e688d135de|e1736ead83efd639|384392714||t20797.4440769225s|s136188b|136188|rds|local|vector|||1.43||
-report|stem|513449497e1265c6|44efc2fa35702f54|7f659142f9486676|787668912|docs/report.html*docs/report.qmd|t20797.4442567443s|s30783b|30783|file|local|vector|||15.35||
+plot_model_results|stem|4806c062042f9f83|96cd43e688d135de|4408d2bb38630fd6|384392714||t20797.4467547674s|s295667b|295667|rds|local|vector|||0.5||
+report|stem|513449497e1265c6|44efc2fa35702f54|4924fa6591f60b56|787668912|docs/report.html*docs/report.qmd|t20797.4468468567s|s30783b|30783|file|local|vector|||7.89||
